@@ -1,0 +1,6 @@
+@TestAuthenticationCustomNugetPackage_HostAddress = http://localhost:5077
+
+GET {{TestAuthenticationCustomNugetPackage_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
